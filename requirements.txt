@@ -1,0 +1,10 @@
+Flask
+PyPDF2
+python-dotenv
+langchain
+langchain-google-genai
+langchain-community
+chromadb
+nest_asyncio
+gunicorn
+gevent
