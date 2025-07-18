@@ -8,20 +8,20 @@
 AskPDF is a private, local-first AI web app to **chat with your PDFs**.  
 Upload any document and ask questions in real-time — powered by **LangChain**, **Flask**, and **Google's Gemini API**.
 
-- No hallucinations 🧠
-- No server storage 🔒
-- Just answers from your actual PDF 💬
+- No hallucinations 
+- No server storage 
+- Just answers from your actual PDF 
 
 ---
 
-## ✨ Features
+##  Features
 
-- 📄 **Upload PDFs** via drag-and-drop or file picker
-- 🤖 **Ask Questions** in plain language
-- 🧠 **Gemini-Powered AI** answers only from the uploaded PDF using RAG pipeline
-- 📚 **Multiple PDFs** supported per session
-- 🎨 **Dark & Light Theme** toggle
-- 🔐 **Secure Uploads** with file sanitization and rate limits
+-  **Upload PDFs** via drag-and-drop or file picker
+-  **Ask Questions** in plain language
+- **Gemini-Powered AI** answers only from the uploaded PDF using RAG pipeline
+- **Multiple PDFs** supported per session
+- **Dark & Light Theme** toggle
+- **Secure Uploads** with file sanitization and rate limits
 
 ---
 
