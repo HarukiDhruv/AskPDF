@@ -1,27 +1,16 @@
-# AskPDF 
-## _Unlock Knowledge From Your PDFs — Fast, Secure, AI-Powered_
+# AskPDF
 
-[![MIT License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-[![Built with Python](https://img.shields.io/badge/built%20with-Python-3670A0?logo=python&logoColor=ffdd54)](https://www.python.org/)
-[![Star this repo](https://img.shields.io/github/stars/HarukiDhruv/AskPDF?style=social)](https://github.com/HarukiDhruv/AskPDF)
+Ask questions about PDFs in plain language. The app retrieves relevant passages and uses Google Gemini to generate an answer.
 
-AskPDF is a private, local-first AI web app to **chat with your PDFs**.  
-Upload any document and ask questions in real-time — powered by **LangChain**, **Flask**, and **Google's Gemini API**.
+Check answers against the original document. The app uses an external API, so avoid uploading confidential documents.
 
-- No hallucinations 
-- No server storage 
-- Just answers from your actual PDF 
-
----
-
-##  Features
+## Features
 
 -  **Upload PDFs** via drag-and-drop or file picker
 -  **Ask Questions** in plain language
-- **Gemini-Powered AI** answers only from the uploaded PDF using RAG pipeline
+- **Gemini-Powered AI** uses retrieved PDF passages as context
 - **Multiple PDFs** supported per session
 - **Dark & Light Theme** toggle
-- **Secure Uploads** with file sanitization and rate limits
 
 ---
 
@@ -41,4 +30,4 @@ Upload any document and ask questions in real-time — powered by **LangChain**,
 
 ```bash
 git clone https://github.com/HarukiDhruv/AskPDF.git
-cd AskPDF
+cd AskPDF```
